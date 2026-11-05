@@ -211,6 +211,8 @@ def main(argv: list[str] | None = None) -> int:
         if result == 0:
             from hyops.update.checker import maybe_print_update_notice
 
+import utils.transport
+import utils.session
             maybe_print_update_notice(ns.cmd)
         return result
     except KeyboardInterrupt:
